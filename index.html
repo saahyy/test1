@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>소실점</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 주소 끝의 #left, #right 를 받는 빈 태그 -->
+  <div id="left"></div>
+  <div id="right"></div>
+
+  <div class="half">
+    <div class="side side-left">
+      <!-- 처음 클릭: 이 사진이 2분할 -->
+      <a class="one" href="#left"><img src="images/p4.jpg" alt=""></a>
+      <!-- 두 번째 클릭: 4분할 페이지로 이동 -->
+      <a class="go" href="split.html"><img src="images/p4.jpg" alt=""></a>
+      <div class="pair">
+        <img src="images/p1.jpg" alt="">
+        <img src="images/p2.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="side side-right">
+      <!-- 처음 클릭: 이 사진이 2분할 -->
+      <a class="one" href="#right"><img src="images/p1.jpg" alt=""></a>
+      <!-- 두 번째 클릭: 4분할 페이지로 이동 -->
+      <a class="go" href="split.html"><img src="images/p1.jpg" alt=""></a>
+      <div class="pair">
+        <img src="images/p3.jpg" alt="">
+        <img src="images/p4.jpg" alt="">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
